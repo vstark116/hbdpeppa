@@ -25,6 +25,7 @@
 	<link rel="stylesheet" type="text/css" href="stylesheet.css">
 	<link rel="stylesheet" type="text/css" href="loading.css">
 	<link href='http://fonts.googleapis.com/css?family=Signika' rel='stylesheet' type='text/css'>
+	<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 	<!-- <link href='http://fonts.googleapis.com/css?family=Nunito' rel='stylesheet' type='text/css'> -->
 	<!-- <link rel="stylesheet/less" href="cake.less">
 	<script src="//cdnjs.cloudflare.com/ajax/libs/less.js/2.1.0/less.min.js"></script> -->
@@ -32,6 +33,18 @@
 </head>
 
 <body>
+	<div id="envelope-screen">
+		<div class="envelope-wrapper">
+		  <div class="envelope" id="envelope-btn">
+			<div class="envelope-flap"></div>
+			<div class="envelope-paper">
+			  <div class="heart"></div>
+			</div>
+		  </div>
+		  <p class="tap-instruction">Chạm để mở quà nhé, Peppa!</p>
+		</div>
+	</div>
+
 	<div class="loading"></div>
 	
 	<audio class="song" controls loop>
@@ -154,7 +167,6 @@
 			<div class="row">
 				<div class="col-md-6 text-center col-md-offset-3">
 					<button class="btn btn-primary" id="turn_on">Turn On Lights</button>
-					<button class="btn btn-primary" id="play">Play Music</button>
 					<button class="btn btn-primary" id="bannar_coming">Let's Decorate</button>
 					<button class="btn btn-primary" id="balloons_flying">Fly With Balloons</button>
 					<button class="btn btn-primary" id="cake_fadein">Most Delicious Cake Ever</button>
